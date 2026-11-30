@@ -1,0 +1,49 @@
+{
+  "id": "my.jepa.addons",
+  "name": "jepa Addons",
+  "version": "1.7.1",
+  "description": "Multi-source lossless addon: Qobuz hi-res (up to 24-bit/192kHz), Tidal, Monochrome, Netease, Internet Archive, Wikimedia Commons, Deezer catalogue. Automatic failover.",
+  "resources": [
+    "search",
+    "stream"
+  ],
+  "bitchordAuth": false,
+  "checkValidLossless": 0,
+  "allowDownloads": 1,
+  "settings": [
+    {
+      "key": "quality",
+      "type": "select",
+      "default": "lossless",
+      "options": [
+        {
+          "label": "Lossless (FLAC, up to 24/192)",
+          "value": "lossless"
+        },
+        {
+          "label": "High (FLAC, up to 24/96)",
+          "value": "high"
+        },
+        {
+          "label": "Low (data saver)",
+          "value": "low"
+        }
+      ]
+    },
+    {
+      "key": "atmos",
+      "type": "select",
+      "default": "stereo",
+      "options": [
+        {
+          "label": "Stereo only",
+          "value": "stereo"
+        },
+        {
+          "label": "Dolby Atmos when available",
+          "value": "auto"
+        }
+      ]
+    }
+  ]
+}
